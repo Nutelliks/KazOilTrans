@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-navy font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-navy;
+  }
+
+  ::selection {
+    background-color: theme('colors.amber.500');
+    color: theme('colors.navy.900');
+  }
+
+  /* Consistent, visible keyboard focus everywhere. */
+  :focus-visible {
+    outline: 2px solid theme('colors.amber.500');
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-container px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-y {
+    @apply py-14 sm:py-16 lg:py-20;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-amber-600;
+  }
+
+  .card-surface {
+    @apply rounded-xl border border-surface-300 bg-white shadow-card;
+  }
+
+  .prose-corporate p {
+    @apply mb-4 text-base leading-relaxed text-navy-600 last:mb-0;
+  }
+
+  .leaflet-container {
+    @apply rounded-xl border border-surface-300;
+    font-family: theme('fontFamily.sans');
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

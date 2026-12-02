@@ -1,0 +1,1711 @@
+[2m11:23:57[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:23:57[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:23:57[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:23:57[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:00[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:00[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:00[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:00[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Input.tsx: Missing initializer in const declaration. (15:60)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mInput[31m [33m=[31m forwardRef[33m<[31m[33mHTMLInputElement[31m[33m,[31m [33mInputProps[31m[33m>[31m([36mfunction[31m [33mInput[31m(
+ [90m    |[31m                                                             [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Input.tsx[39m:15:60
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
+     |                                                              ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:14[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:18[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:18[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:18[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:18[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:18[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Textarea.tsx: Missing initializer in const declaration. (15:69)
+
+[0m [90m 13 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 14 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 15 |[31m [36mexport[31m [36mconst[31m [33mTextarea[31m [33m=[31m forwardRef[33m<[31m[33mHTMLTextAreaElement[31m[33m,[31m [33mTextareaProps[31m[33m>[31m([36mfunction[31m [33mTextarea[31m(
+ [90m    |[31m                                                                      [31m[1m^[22m[31m
+ [90m 16 |[31m   {
+ [90m 17 |[31m     label[33m,[31m
+ [90m 18 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Textarea.tsx[39m:15:69
+[33m  13 |   * can read the current value on submit — without it every field validates as empty.
+  14 |   */
+  15 |  export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
+     |                                                                       ^
+  16 |    {
+  17 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:31[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:31[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:31[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:32[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+[2m11:24:36[22m [31m[1m[vite][22m[39m [31mInternal server error: D:\User\MiniMaxProjects\KazOilTrans\frontend\src\components\ui\Select.tsx: Missing initializer in const declaration. (23:63)
+
+[0m [90m 21 |[31m [90m * can read the current value on submit — without it every field validates as empty.[31m
+ [90m 22 |[31m [90m */[31m
+[31m[1m>[22m[31m[90m 23 |[31m [36mexport[31m [36mconst[31m [33mSelect[31m [33m=[31m forwardRef[33m<[31m[33mHTMLSelectElement[31m[33m,[31m [33mSelectProps[31m[33m>[31m([36mfunction[31m [33mSelect[31m(
+ [90m    |[31m                                                                [31m[1m^[22m[31m
+ [90m 24 |[31m   {
+ [90m 25 |[31m     label[33m,[31m
+ [90m 26 |[31m     hint[33m,[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mD:/User/MiniMaxProjects/KazOilTrans/frontend/src/components/ui/Select.tsx[39m:23:63
+[33m  21 |   * can read the current value on submit — without it every field validates as empty.
+  22 |   */
+  23 |  export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
+     |                                                                 ^
+  24 |    {
+  25 |      label,[39m
+      at constructor (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:6643:19)
+      at TypeScriptParserMixin.parseVar (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10443:16)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10281:10)
+      at TypeScriptParserMixin.parseVarStatement (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13364:31)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9890:23)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseStatementListItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9785:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10993:17)
+      at TypeScriptParserMixin.parseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13613:85)
+      at TypeScriptParserMixin.maybeParseExportDeclaration (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10949:31)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10868:29)
+      at TypeScriptParserMixin.parseExport (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13341:20)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9917:27)
+      at TypeScriptParserMixin.parseStatementContent (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:13464:18)
+      at TypeScriptParserMixin.parseStatementLike (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9805:17)
+      at TypeScriptParserMixin.parseModuleItem (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9782:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10368:36)
+      at TypeScriptParserMixin.parseBlockBody (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:10361:10)
+      at TypeScriptParserMixin.parseProgram (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9644:10)
+      at TypeScriptParserMixin.parseTopLevel (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:9634:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14913:25)
+      at TypeScriptParserMixin.parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14237:18)
+      at parse (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\parser\lib\index.js:14947:38)
+      at parser (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:261:32)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:189:28
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:113:33
+      at step (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:287:14)
+      at D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (D:\User\MiniMaxProjects\KazOilTrans\frontend\node_modules\gensync\index.js:223:11)
